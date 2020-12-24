@@ -1,0 +1,5 @@
+A aplicação conta com um projeto de teste utilizando XUnit. Dentro deste contexto, foram realizados testes unitários em repositórios, classes de Negócios e Controllers. Cada camada de teste está separada, para visualizar a separação basta acessar em View e selecionar opção Test Explorer, onde é possível visualizar todos os testes.
+
+A execução dos testes é feita através do ícone de execução ou pelo comando (Ctrl + R, T). Durante o processo de desenvolvimento foram utilizadas algumas abordagens como Stub e Fixture para facilitar a realização dos testes. Além disso, testes feitos no repositório e controllers são realizados com banco em memória, um recurso que podemos utilizar com o EntityFramework. Abstraindo as configurações em uma startup própria para teste, foram colocadas as configurações para o projeto teste, como as configurações para utilizar o banco em memória.
+
+Para mais informações sobre o teste, acesso a pasta raiz do diretório. Nela contém a documentação completa sobre os teste.
